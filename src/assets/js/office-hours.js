@@ -632,7 +632,7 @@
     const text = (s) => String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
     const place = /zoom/i.test(mail.values.mode)
       ? "Zoom. The link comes with the confirmation."
-      : "Ångström Laboratory, Lägerhyddsvägen 1, 752 37 Uppsala, Sweden";
+      : "Ångström Laboratory, Regementsvägen 10, 752 37 Uppsala, Sweden";
     const uid = Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10) + "@asfawlab";
     return (
       [
