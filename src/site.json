@@ -1,0 +1,171 @@
+{
+  "_about": "Site settings read by build.py: the navigation, each page's title and description, and the structured data search engines read. Page content lives in src/pages/.",
+  "name": "AsfawLab",
+  "social_image": "assets/img/social.png",
+  "social_image_alt": "AsfawLab: battery carbons from forest residues and recycled graphite. Ångström Laboratory, Uppsala University.",
+  "nav": [
+    {
+      "href": "research.html",
+      "label": "Research",
+      "key": "research"
+    },
+    {
+      "href": "pi-habtom-asfaw.html",
+      "label": "PI",
+      "key": "pi"
+    },
+    {
+      "href": "team.html",
+      "label": "Team",
+      "key": "team"
+    },
+    {
+      "href": "publications.html",
+      "label": "Publications",
+      "key": "publications"
+    },
+    {
+      "href": "teaching.html",
+      "label": "Teaching",
+      "key": "teaching"
+    },
+    {
+      "href": "office-hours.html",
+      "label": "Office hours",
+      "key": "office"
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "key": "index",
+      "title": "AsfawLab | Battery carbons from forest residues and recycled graphite",
+      "description": "AsfawLab is Dr. Habtom Desta Asfaw's research group at Uppsala University's Ångström Laboratory: hard carbons from biomass, natural and recycled graphite, and sodium-ion, lithium-ion and dual-ion batteries.",
+      "structured_data": "organization"
+    },
+    {
+      "file": "research.html",
+      "key": "research",
+      "title": "Research | AsfawLab",
+      "description": "Five lines of work on sustainable carbon materials for batteries, benchmarks from our papers, funded projects, facilities and partners."
+    },
+    {
+      "file": "pi-habtom-asfaw.html",
+      "key": "pi",
+      "title": "Habtom Desta Asfaw, principal investigator | AsfawLab",
+      "description": "Biography, career, funding, mentoring and selected works of Dr. Habtom Desta Asfaw, researcher in Structural Chemistry at Uppsala University.",
+      "structured_data": "person"
+    },
+    {
+      "file": "team.html",
+      "key": "team",
+      "title": "Team | AsfawLab",
+      "description": "Members, alumni and collaborators of AsfawLab at Uppsala University, and how to join as a student, fellow or visiting researcher."
+    },
+    {
+      "file": "publications.html",
+      "key": "publications",
+      "title": "Publications | AsfawLab",
+      "description": "Peer-reviewed articles, a book chapter, a patent application, an open dataset and theses from AsfawLab, searchable, with citation export.",
+      "scripts": [
+        "publications.js"
+      ]
+    },
+    {
+      "file": "teaching.html",
+      "key": "teaching",
+      "title": "Teaching | AsfawLab",
+      "description": "Batteries and Storage (1KB274), lectures, bachelor's and master's thesis projects, and the supervision record of AsfawLab at Uppsala University."
+    },
+    {
+      "file": "office-hours.html",
+      "key": "office",
+      "title": "Office hours | AsfawLab",
+      "description": "Office hours with Dr. Habtom Desta Asfaw: weekly windows in Uppsala time, a meeting request form, directions to the Ångström Laboratory and who to contact.",
+      "scripts": [
+        "office-hours.js"
+      ]
+    },
+    {
+      "file": "404.html",
+      "key": "404",
+      "title": "Page not found | AsfawLab",
+      "description": "The page you asked for is not on the AsfawLab website. Links to every section of the site.",
+      "in_sitemap": false
+    }
+  ],
+  "structured_data": {
+    "organization": {
+      "@context": "https://schema.org",
+      "@type": "ResearchOrganization",
+      "name": "AsfawLab",
+      "alternateName": "Asfaw Research Group: Sustainable Materials and Circularity for Electrochemical Energy Storage",
+      "description": "Research group of Dr. Habtom Desta Asfaw in Structural Chemistry, Department of Chemistry – Ångström Laboratory, Uppsala University.",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Uppsala University",
+        "url": "https://www.uu.se/en"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Lägerhyddsvägen 1",
+        "postalCode": "752 37",
+        "addressLocality": "Uppsala",
+        "addressCountry": "SE"
+      },
+      "email": "mailto:habtom.desta.asfaw@kemi.uu.se",
+      "member": {
+        "@type": "Person",
+        "name": "Habtom Desta Asfaw",
+        "jobTitle": "Principal investigator"
+      }
+    },
+    "person": {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Habtom Desta Asfaw",
+      "alternateName": "Habtom D. Asfaw",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Researcher and principal investigator",
+      "email": "mailto:habtom.desta.asfaw@kemi.uu.se",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Uppsala University, Department of Chemistry – Ångström Laboratory (Structural Chemistry)",
+        "url": "https://www.uu.se/en/department/chemistry-angstrom-laboratory"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Uppsala University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Université de Toulouse"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Université de Picardie Jules Verne"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Politechnika Warszawska"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Addis Ababa University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Ambo College – Jimma University"
+        }
+      ],
+      "sameAs": [
+        "https://www.uu.se/en/contact-and-organisation/staff?query=N12-273",
+        "https://scholar.google.com/citations?user=q4HODlIAAAAJ&hl=en",
+        "https://orcid.org/0000-0001-5861-4281",
+        "https://uu.diva-portal.org/smash/person.jsf?pid=authority-person:19255",
+        "https://www.researchgate.net/profile/Habtom-Asfaw-2"
+      ]
+    }
+  }
+}

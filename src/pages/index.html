@@ -1,0 +1,264 @@
+    <section class="hero" aria-labelledby="home-h1">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <h1 id="home-h1">We make battery carbons from forest residues and recycled graphite.</h1>
+          <p class="abstract">AsfawLab is Dr. Habtom Desta Asfaw’s research group in Structural Chemistry at Uppsala University’s Ångström Laboratory. We turn lignin, bark, cork and spent graphite into electrodes for sodium-ion, lithium-ion and dual-ion batteries, and we study what the ions do once they are inside.</p>
+          <div class="hero__actions">
+            <a class="btn" href="research.html">Read the research</a>
+            <a class="btn btn--line" href="publications.html">Browse publications</a>
+          </div>
+        </div>
+
+        <!-- The carbon cycle we work on, drawn the way a chemist would: six positions on a ring, with what they share in the middle. -->
+        <div class="ring ring--draw" data-ring>
+          <div class="ring__stage">
+            <svg class="ring__svg" viewBox="0 0 640 500" aria-hidden="true" focusable="false">
+              <g>
+                <line class="ring__bond" data-i="0" pathLength="1" style="--d:6" x1="320" y1="152" x2="320" y2="92"/>
+                <line class="ring__bond" data-i="1" pathLength="1" style="--d:7" x1="403.14" y1="200" x2="455.1" y2="170"/>
+                <line class="ring__bond" data-i="2" pathLength="1" style="--d:8" x1="403.14" y1="296" x2="455.1" y2="326"/>
+                <line class="ring__bond" data-i="3" pathLength="1" style="--d:9" x1="320" y1="344" x2="320" y2="404"/>
+                <line class="ring__bond" data-i="4" pathLength="1" style="--d:10" x1="236.86" y1="296" x2="184.9" y2="326"/>
+                <line class="ring__bond" data-i="5" pathLength="1" style="--d:11" x1="236.86" y1="200" x2="184.9" y2="170"/>
+              </g>
+              <g>
+                <line class="ring__edge" pathLength="1" style="--d:0" x1="320" y1="152" x2="403.14" y2="200"/>
+                <line class="ring__edge" pathLength="1" style="--d:1" x1="403.14" y1="200" x2="403.14" y2="296"/>
+                <line class="ring__edge" pathLength="1" style="--d:2" x1="403.14" y1="296" x2="320" y2="344"/>
+                <line class="ring__edge" pathLength="1" style="--d:3" x1="320" y1="344" x2="236.86" y2="296"/>
+                <line class="ring__edge" pathLength="1" style="--d:4" x1="236.86" y1="296" x2="236.86" y2="200"/>
+                <line class="ring__edge" pathLength="1" style="--d:5" x1="236.86" y1="200" x2="320" y2="152"/>
+              </g>
+              <circle class="ring__pi" data-i="c" pathLength="1" style="--d:6" cx="320" cy="248" r="56"/>
+              <g>
+                <path class="ring__chev" style="--d:6" d="M-4-5 3 0-4 5" transform="translate(361.57 176) rotate(30)"/>
+                <path class="ring__chev" style="--d:7" d="M-4-5 3 0-4 5" transform="translate(403.14 248) rotate(90)"/>
+                <path class="ring__chev" style="--d:8" d="M-4-5 3 0-4 5" transform="translate(361.57 320) rotate(150)"/>
+                <path class="ring__chev" style="--d:9" d="M-4-5 3 0-4 5" transform="translate(278.43 320) rotate(210)"/>
+                <path class="ring__chev" style="--d:10" d="M-4-5 3 0-4 5" transform="translate(236.86 248) rotate(270)"/>
+                <path class="ring__chev" style="--d:11" d="M-4-5 3 0-4 5" transform="translate(278.43 176) rotate(330)"/>
+              </g>
+              <g>
+                <circle class="ring__atom" data-i="0" style="--d:6" cx="320" cy="152" r="8"/>
+                <circle class="ring__atom" data-i="1" style="--d:7" cx="403.14" cy="200" r="8"/>
+                <circle class="ring__atom" data-i="2" style="--d:8" cx="403.14" cy="296" r="8"/>
+                <circle class="ring__atom" data-i="3" style="--d:9" cx="320" cy="344" r="8"/>
+                <circle class="ring__atom" data-i="4" style="--d:10" cx="236.86" cy="296" r="8"/>
+                <circle class="ring__atom" data-i="5" style="--d:11" cx="236.86" cy="200" r="8"/>
+              </g>
+            </svg>
+
+            <div role="tablist" aria-label="The carbon cycle we work on. Six positions on a ring, and what they share.">
+              <button class="ring__tab" role="tab" type="button" data-pos="0" style="--d:7" id="ring-tab-0" aria-controls="ring-panel-0" aria-selected="true">
+                <span class="ring__name">Feedstock</span><span class="ring__hint">lignin, bark, cork, fibre sludge</span>
+              </button>
+              <button class="ring__tab" role="tab" type="button" data-pos="1" style="--d:8" id="ring-tab-1" aria-controls="ring-panel-1" aria-selected="false" tabindex="-1">
+                <span class="ring__name">Carbonize</span><span class="ring__hint">induction, bio-oil sealing, catalysis</span>
+              </button>
+              <button class="ring__tab" role="tab" type="button" data-pos="2" style="--d:9" id="ring-tab-2" aria-controls="ring-panel-2" aria-selected="false" tabindex="-1">
+                <span class="ring__name">Characterize</span><span class="ring__hint">Raman, XPS, PDF, SAXS</span>
+              </button>
+              <button class="ring__tab" role="tab" type="button" data-pos="3" style="--d:10" id="ring-tab-3" aria-controls="ring-panel-3" aria-selected="false" tabindex="-1">
+                <span class="ring__name">Store</span><span class="ring__hint">Na-ion, Li-ion and dual-ion cells</span>
+              </button>
+              <button class="ring__tab" role="tab" type="button" data-pos="4" style="--d:11" id="ring-tab-4" aria-controls="ring-panel-4" aria-selected="false" tabindex="-1">
+                <span class="ring__name">Remediate</span><span class="ring__hint">porous sorbents for water</span>
+              </button>
+              <button class="ring__tab" role="tab" type="button" data-pos="5" style="--d:12" id="ring-tab-5" aria-controls="ring-panel-5" aria-selected="false" tabindex="-1">
+                <span class="ring__name">Recover</span><span class="ring__hint">natural and spent graphite</span>
+              </button>
+              <button class="ring__tab" role="tab" type="button" data-pos="c" style="--d:13" id="ring-tab-c" aria-controls="ring-panel-c" aria-selected="false" tabindex="-1">
+                <span class="ring__name">Model</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="ring__panels">
+            <div class="ring__panel" role="tabpanel" id="ring-panel-0" aria-labelledby="ring-tab-0" tabindex="0">
+              <h2>Feedstock</h2>
+              <p>We start from what Nordic forestry and pulp mills leave behind: kraft lignin, lignosulfonates, cork, bark, sawdust and paper-mill fibre sludge.</p>
+              <p class="result">A meta-analysis of waste-biomass hard carbons places the best carbonization window at 1200–1400 °C. <span class="muted">Processes, 2023</span></p>
+              <p><a href="research.html#upcycling">Upcycling waste into functional carbons</a></p>
+            </div>
+            <div class="ring__panel" role="tabpanel" id="ring-panel-1" aria-labelledby="ring-tab-1" tabindex="0" hidden>
+              <h2>Carbonize</h2>
+              <p>In place of slow tube furnaces: oxidative stabilization at 300 °C, bio-oil surface sealing, induction heating, and catalytic graphitization at 1300 °C.</p>
+              <p class="result">Induction carbonization reaches 95.0 % initial Coulombic efficiency while using about 60 % less energy. <span class="muted">Carbon Energy, 2026</span></p>
+              <p><a href="research.html#processing">Low-energy processing and carbonization</a></p>
+            </div>
+            <div class="ring__panel" role="tabpanel" id="ring-panel-2" aria-labelledby="ring-tab-2" tabindex="0" hidden>
+              <h2>Characterize</h2>
+              <p>Raman, XPS, XRD and gas sorption in the lab, and total scattering (PDF) and SAXS/SANS at MAX IV, show how layers, defects and closed pores are arranged.</p>
+              <p class="result">Bio-oil sealing cuts BET surface area from 28 to 9 m²/g and raises the closed-to-open pore ratio from 0.33 to 6.7. <span class="muted">Journal of Power Sources, 2025</span></p>
+              <p><a href="research.html#facilities">Facilities and methods</a></p>
+            </div>
+            <div class="ring__panel" role="tabpanel" id="ring-panel-3" aria-labelledby="ring-tab-3" tabindex="0" hidden>
+              <h2>Store</h2>
+              <p>We test the carbons in sodium-ion, lithium-ion, potassium and dual-ion cells, and in structural supercapacitors.</p>
+              <p class="result">Cork-derived hard carbon delivers 276 mAh/g, and 152 mAh/g in a full cell against Prussian white. <span class="muted">Sustainable Materials and Technologies, 2022</span></p>
+              <p><a href="research.html#benchmarks">Benchmarks from our papers</a></p>
+            </div>
+            <div class="ring__panel" role="tabpanel" id="ring-panel-4" aria-labelledby="ring-tab-4" tabindex="0" hidden>
+              <h2>Remediate</h2>
+              <p>The same micro- and mesoporous carbons are being extended toward sorbents that take dyes and PFAS out of water.</p>
+              <p class="result">A direction that builds on our porous-carbon platform for energy storage.</p>
+              <p><a href="research.html#upcycling">Upcycling waste into functional carbons</a></p>
+            </div>
+            <div class="ring__panel" role="tabpanel" id="ring-panel-5" aria-labelledby="ring-tab-5" tabindex="0" hidden>
+              <h2>Recover</h2>
+              <p>HF-free purification of natural graphite and regeneration of graphite from spent lithium-ion cells close the loop, within BASE subproject P7.</p>
+              <p class="result">A polymeric interphase lifts potassium dual-ion Coulombic efficiency from below 90 % to 97–99 %. <span class="muted">Cell Reports Physical Science, 2022</span></p>
+              <p><a href="research.html#graphite">Natural and recycled graphite</a></p>
+            </div>
+            <div class="ring__panel" role="tabpanel" id="ring-panel-c" aria-labelledby="ring-tab-c" tabindex="0" hidden>
+              <h2>Model</h2>
+              <p>What every position shares. Machine-learned interatomic potentials (MACE and GAP) and molecular dynamics, checked against scattering data, connect atomic structure to what a cell delivers.</p>
+              <p class="result">With KTH we also train XGBoost/SHAP models that map processing conditions to performance.</p>
+              <p><a href="research.html#modelling">Machine-learned potentials for disordered carbons and oxides</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="home-research">
+      <div class="wrap band__grid">
+        <header class="band__head">
+          <h2 id="home-research">Research</h2>
+          <p>Five lines of work that share one material.</p>
+        </header>
+        <div class="band__body">
+          <ul class="rows">
+            <li><a class="row-link" href="research.html#data-driven">
+              <span class="row-link__t">Data-driven synthesis of biomass carbons</span>
+              <span class="row-link__d">Maps from feedstock and process to structure and performance, with open Python tools.</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+            <li><a class="row-link" href="research.html#processing">
+              <span class="row-link__t">Low-energy processing and carbonization</span>
+              <span class="row-link__d">Stabilization, bio-oil sealing, induction heating and catalytic graphitization.</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+            <li><a class="row-link" href="research.html#upcycling">
+              <span class="row-link__t">Upcycling waste into functional carbons</span>
+              <span class="row-link__d">Pulp-industry residues become anodes, binders, supercapacitor electrodes and sorbents.</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+            <li><a class="row-link" href="research.html#modelling">
+              <span class="row-link__t">Machine-learned potentials for disordered carbons and oxides</span>
+              <span class="row-link__d">Scattering and atomistic simulation across length scales that DFT cannot reach.</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+            <li><a class="row-link" href="research.html#graphite">
+              <span class="row-link__t">Natural and recycled graphite</span>
+              <span class="row-link__d">HF-free purification, interface stabilization and regeneration of spent graphite.</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+          </ul>
+          <p class="small"><a href="research.html#benchmarks">Benchmarks from our papers</a> and <a href="research.html#projects">funded projects</a> are on the Research page.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--alt" aria-labelledby="home-recent">
+      <div class="wrap band__grid">
+        <header class="band__head">
+          <h2 id="home-recent">Recent</h2>
+          <p>The newest work, and what has changed in the group.</p>
+        </header>
+        <div class="band__body cols-2">
+          <div>
+            <h3 class="sub">Latest outputs</h3>
+            <ul class="refs js-only" data-pubs-latest="4"></ul>
+            <noscript><p class="small">The publication list needs JavaScript. See <a href="https://scholar.google.com/citations?user=q4HODlIAAAAJ&amp;hl=en">Google Scholar</a>.</p></noscript>
+            <p class="small" style="margin-top:1rem"><a href="publications.html">All <span data-fill="works">36</span> works</a></p>
+          </div>
+          <div>
+            <h3 class="sub">Lab notes</h3>
+            <ol class="timeline timeline--notes">
+              <li><span class="when">Oct 2026</span><div><p class="what">Recruitment closed for a two-year postdoctoral position in structural analysis of carbon materials</p><p>Reference UFV-PA 2026/2862. The new colleague will be added to the team page on arrival.</p></div></li>
+              <li><span class="when">Oct 2026</span><div><p class="what">Open dataset and Python notebooks for kraft-lignin hard carbon published on Zenodo</p></div></li>
+              <li><span class="when">2026</span><div><p class="what">Akshay Biju and Jiayi Liu joined as PhD students</p></div></li>
+              <li><span class="when">Apr 2026</span><div><p class="what">A project with the University of Borås on industrial residual streams began</p></div></li>
+              <li><span class="when">Apr 2025</span><div><p class="what">Dr. Monalisa Chakraborty joined as postdoctoral researcher</p></div></li>
+              <li><span class="when">2025</span><div><p class="what">BASE phase 2 began, with subproject P7 on carbon materials in batteries</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="home-people">
+      <div class="wrap band__grid">
+        <header class="band__head">
+          <h2 id="home-people">People</h2>
+          <p>Four of us, in Structural Chemistry at the Ångström Laboratory.</p>
+        </header>
+        <div class="band__body">
+          <ul class="people">
+            <li class="person">
+              <span class="avatar avatar--na" aria-hidden="true">HA</span>
+              <div>
+                <p class="person__name"><a href="pi-habtom-asfaw.html">Dr. Habtom Desta Asfaw</a></p>
+                <p class="person__role">Principal investigator</p>
+              </div>
+            </li>
+            <li class="person">
+              <span class="avatar" aria-hidden="true">MC</span>
+              <div>
+                <p class="person__name"><a href="team.html#chakraborty">Dr. Monalisa Chakraborty</a></p>
+                <p class="person__role">Postdoctoral researcher</p>
+              </div>
+            </li>
+            <li class="person">
+              <span class="avatar" aria-hidden="true">AB</span>
+              <div>
+                <p class="person__name"><a href="team.html#biju">Akshay Biju</a></p>
+                <p class="person__role">PhD student</p>
+              </div>
+            </li>
+            <li class="person">
+              <span class="avatar" aria-hidden="true">JL</span>
+              <div>
+                <p class="person__name"><a href="team.html#liu">Jiayi Liu</a></p>
+                <p class="person__role">PhD student</p>
+              </div>
+            </li>
+          </ul>
+          <p class="small"><a href="team.html#alumni">Alumni</a> and <a href="team.html#collaborators">collaborators</a> are on the Team page.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--alt" aria-labelledby="home-join">
+      <div class="wrap band__grid">
+        <header class="band__head">
+          <h2 id="home-join">Work with us</h2>
+        </header>
+        <div class="band__body">
+          <ul class="rows">
+            <li><a class="row-link" href="teaching.html#thesis-projects">
+              <span class="row-link__t">Thesis projects</span>
+              <span class="row-link__d">Bachelor’s (15 hp) and master’s (30–45 hp) projects in four areas. Write to us two to four months before you want to start.</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+            <li><a class="row-link" href="team.html#join">
+              <span class="row-link__t">Positions and fellowships</span>
+              <span class="row-link__d">No salaried position is open right now. Fellowship co-applications (MSCA, Wenner-Gren, Carl Trygger, WISE) are welcome all year.</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+            <li><a class="row-link" href="office-hours.html">
+              <span class="row-link__t">Office hours</span>
+              <span class="row-link__d">Course advising for 1KB274, thesis consultations and meetings with collaborators, at the Ångström Laboratory or on Zoom.</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="home-funding">
+      <div class="wrap band__grid">
+        <header class="band__head">
+          <h2 id="home-funding">Funding and partners</h2>
+        </header>
+        <div class="band__body">
+          <div class="prose">
+            <p>Our work is supported by the Swedish Energy Agency, Vinnova through Batteries Sweden (BASE), STandUp for Energy, the ÅForsk Foundation and Sparbanksstiftelsen Sjuhärad.</p>
+            <p>We work with RISE, Altris AB, KTH Royal Institute of Technology, the University of Borås, Mid Sweden University, Stockholm University, Envigas AB, Momentum Transfer GmbH and the MAX IV Laboratory. <a href="team.html#collaborators">Who we work with, and on what</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>

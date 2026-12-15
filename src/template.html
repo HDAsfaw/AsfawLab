@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AsfawLab">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+{{head_meta}}
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16181a" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    /* Set the theme before first paint: a saved choice wins, otherwise follow the system. */
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.remove("no-js");
+      d.classList.add("js");
+      try { t = localStorage.getItem("asfawlab-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      if (!d.getAttribute("data-theme")) d.setAttribute("data-theme", t);
+    })();
+  </script>
+{{head_extra}}
+</head>
+<body data-page="{{page}}">
+  <a class="skip" href="#main">Skip to content</a>
+
+{{sprite}}
+
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="brand" href="index.html" aria-label="AsfawLab, home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <polygon points="16,3.5 26.8,9.75 26.8,22.25 16,28.5 5.2,22.25 5.2,9.75" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="5.4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="26.8" cy="9.75" r="4.3" fill="var(--accent)" stroke="var(--bg)" stroke-width="1.6"/>
+        </svg>
+        <span>AsfawLab</span>
+      </a>
+      <span class="brand__aff">Ångström Laboratory<br>Uppsala University</span>
+
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+{{nav}}
+        </ul>
+      </nav>
+
+      <div class="tools">
+        <button class="tool" type="button" data-search-open aria-haspopup="dialog">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
+          <span class="tool__label">Search</span>
+          <kbd aria-hidden="true">/</kbd>
+          <span class="sr-only">the site</span>
+        </button>
+        <button class="tool" type="button" data-theme-toggle aria-label="Switch to dark theme">
+          <svg class="i i-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="i i-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <button class="tool nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg>
+          <span class="sr-only">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+{{main}}
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div>
+          <p class="site-footer__brand">AsfawLab</p>
+          <p>Sustainable materials and circularity for electrochemical energy storage. A research group in Structural Chemistry and the Ångström Advanced Battery Centre at Uppsala University.</p>
+          <address>
+            Visit: Ångström Laboratory, Lägerhyddsvägen 1, 752 37 Uppsala<br>
+            Post: Department of Chemistry – Ångström, Box 538, 751 21 Uppsala, Sweden
+          </address>
+        </div>
+        <nav aria-label="Site">
+          <h2>Site</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="pi-habtom-asfaw.html">PI</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="office-hours.html">Office hours</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Profiles</h2>
+          <ul>
+            <li><a href="https://www.uu.se/en/contact-and-organisation/staff?query=N12-273" target="_blank" rel="noopener">Uppsala University staff page</a></li>
+            <li><a href="https://scholar.google.com/citations?user=q4HODlIAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="https://orcid.org/0000-0001-5861-4281" target="_blank" rel="noopener">ORCID 0000-0001-5861-4281</a></li>
+            <li><a href="https://uu.diva-portal.org/smash/person.jsf?pid=authority-person:19255" target="_blank" rel="noopener">Uppsala DiVA</a></li>
+            <li><a href="https://doi.org/10.5281/zenodo.23442031" target="_blank" rel="noopener">Open dataset on Zenodo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:habtom.desta.asfaw@kemi.uu.se">habtom.desta.asfaw@kemi.uu.se</a></li>
+            <li><button class="linkbtn" type="button" data-copy="habtom.desta.asfaw@kemi.uu.se" data-copy-label="Email address">Copy email address</button></li>
+            <li>University switchboard <span class="nowrap">+46 18 471 00 00</span></li>
+            <li><a href="office-hours.html#request">Request a meeting</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__end">
+        <span>© 2026 AsfawLab, Department of Chemistry – Ångström Laboratory, Uppsala University</span>
+        <span>Updated {{updated}}. Citation counts from Google Scholar, <span data-fill="snapshot">December 2026</span>. Set in Archivo and STIX Two Text.</span>
+      </div>
+    </div>
+  </footer>
+
+{{scripts}}
+</body>
+</html>
