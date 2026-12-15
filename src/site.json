@@ -7,7 +7,7 @@
     "_about": "The meeting request form on the Office hours page. To have it send messages, create a free access key at https://web3forms.com with the email address that should receive them, and paste the key below. The key is meant to be public. While it is empty, the form prepares an email for the visitor's own mail app instead.",
     "service": "Web3Forms",
     "endpoint": "https://api.web3forms.com/submit",
-    "access_key": ""
+    "access_key": "894d5547-ed37-4f3d-9e4b-5425ea268b2d"
   },
   "nav": [
     {
